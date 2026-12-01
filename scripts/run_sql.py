@@ -27,7 +27,7 @@ try:
             print(df.head(args.rows).to_string(index=False))
             if len(df) > args.rows:
                 print(f"... показано {args.rows} из {len(df)}")
-            print()
+            print() 
         else:
             print(f"--- #{i}: ok, {time.time()-t0:.1f} c")
 finally:
