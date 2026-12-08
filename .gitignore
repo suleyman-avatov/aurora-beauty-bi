@@ -21,3 +21,6 @@ Thumbs.db
 .env
 *.key.json
 service-account*.json
+
+*.duckdb
+*.duckdb.wal
